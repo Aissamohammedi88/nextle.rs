@@ -1,0 +1,1 @@
+rm -rf ~/nextle && unzip -q ~/Téléchargements/nextle-projet.zip -d ~/nextle && cd ~/nextle && find . -type f | sort && grep -rn -E "PRUV|vérifiés|site\(s\) d'appel|précondition\(s\) prouvée|corps avec boucles|pour ces arguments|\.text|\.globl" --include='*' . | grep -v -E '\.nx:|README|\.md:' | head -60
